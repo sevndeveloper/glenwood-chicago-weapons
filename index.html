@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="Browse the official Glenwood Chicago FiveM weapon collection.">
+  <title>Weapon Collection | Glenwood Chicago</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-line"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Glenwood Chicago home">
+      <span class="brand-mark">GC</span>
+      <span class="brand-copy"><strong>GLENWOOD</strong><small>CHICAGO</small></span>
+    </a>
+    <nav>
+      <a class="active" href="#collection">WEAPON COLLECTION</a>
+      <a href="#about">ABOUT</a>
+    </nav>
+    <a class="community-link" href="https://discord.gg/REPLACE-ME" target="_blank" rel="noreferrer">COMMUNITY DISCORD <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> OFFICIAL SERVER COLLECTION</p>
+        <h1>THE <em>WEAPON</em><br>COLLECTION.</h1>
+        <p class="hero-description">Explore the custom weapon lineup featured in Glenwood Chicago. Browse the collection and find the equipment used throughout the city.</p>
+        <a class="primary-button" href="#collection">EXPLORE COLLECTION <span>↓</span></a>
+      </div>
+      <div class="hero-side" aria-hidden="true">
+        <div class="hero-number">GC<span> / 01</span></div>
+        <div class="hero-rule"></div>
+        <p>GLENWOOD<br>CHICAGO</p>
+      </div>
+      <div class="hero-watermark" aria-hidden="true">GC</div>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE ARMORY</p>
+          <h2>WEAPON <em>INDEX</em></h2>
+        </div>
+        <div class="collection-count">
+          <strong id="weapon-count">0</strong>
+          <span>WEAPONS LISTED</span>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <span>⌕</span>
+          <input id="search-input" type="search" placeholder="Search weapons..." autocomplete="off">
+        </label>
+        <div class="filters" id="category-filters" aria-label="Filter by category">
+          <button class="filter active" data-category="All">ALL</button>
+          <button class="filter" data-category="Pistols">PISTOLS</button>
+          <button class="filter" data-category="SMGs">SMGS</button>
+          <button class="filter" data-category="Assault Rifles">RIFLES</button>
+          <button class="filter" data-category="Shotguns">SHOTGUNS</button>
+          <button class="filter" data-category="Snipers">SNIPERS</button>
+          <button class="filter" data-category="Melee">MELEE</button>
+        </div>
+      </div>
+
+      <div class="weapon-grid" id="weapon-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>No weapons match your search. Try another name or category.</div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div>
+        <p class="eyebrow">BUILT FOR THE CITY</p>
+        <h2>GLENWOOD<br><em>CHICAGO.</em></h2>
+      </div>
+      <p>This page is the community weapon directory for Glenwood Chicago. Weapon names and images are displayed for showcase purposes. Check back as the collection grows.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#">
+      <span class="brand-mark">GC</span>
+      <span class="brand-copy"><strong>GLENWOOD</strong><small>CHICAGO</small></span>
+    </a>
+    <span>© <span id="year"></span> GLENWOOD CHICAGO. ALL RIGHTS RESERVED.</span>
+    <a href="#collection">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="modal" id="weapon-modal" aria-hidden="true">
+    <button class="modal-backdrop" data-close aria-label="Close details"></button>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <div class="modal-image-wrap">
+        <img id="modal-image" src="" alt="">
+      </div>
+      <div class="modal-info">
+        <p class="eyebrow" id="modal-category"></p>
+        <h2 id="modal-title"></h2>
+        <p id="modal-description"></p>
+        <span class="modal-tag">GLENWOOD CHICAGO ARMORY</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
